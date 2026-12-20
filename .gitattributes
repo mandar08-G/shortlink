@@ -1,0 +1,4 @@
+# Sab text files LF mein raho (Linux containers/server ke liye)
+* text=auto eol=lf
+*.pdf binary
+*.png binary
